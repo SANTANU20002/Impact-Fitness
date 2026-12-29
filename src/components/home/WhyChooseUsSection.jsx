@@ -118,11 +118,11 @@ export default function WhyChooseUsSection() {
                           </div>
                           {" "}
                           <h5 className="pxl-item--title el-empty">
-                            22,000 square feet Gym
+                          Modern Equipments
                           </h5>
                           {" "}
                           <div className="pxl-item--description el-empty">
-                            Take advantage of our spacious gym equipped with a wide range of gym fitness machines so you can achieve the maximum benefits from your workouts.
+                            Train on modern fitness equipment in a positive environment.
                           </div>
                           {" "}
                         </div>
@@ -139,11 +139,11 @@ export default function WhyChooseUsSection() {
                           </div>
                           {" "}
                           <h5 className="pxl-item--title el-empty">
-                            22,000 square feet Gym
+                          Modern Equipments
                           </h5>
                           {" "}
                           <div className="pxl-item--description el-empty">
-                            Take advantage of our spacious gym equipped with a wide range of gym fitness machines so you can achieve the maximum benefits from your workouts.
+                            Train on modern fitness equipment in a positive environment.
                           </div>
                           {" "}
                         </div>
@@ -176,11 +176,11 @@ export default function WhyChooseUsSection() {
                           </div>
                           {" "}
                           <h5 className="pxl-item--title el-empty">
-                            State of the Art Equipment
+                            Experieanced Trainers
                           </h5>
                           {" "}
                           <div className="pxl-item--description el-empty">
-                            {"We are well equipped with the most up-to-date equipment & sound systems to enhance your class experience. Studios are designed for high-intensity classes."}
+                            Experienced trainers give personalized training guidance.
                           </div>
                           {" "}
                         </div>
@@ -197,11 +197,11 @@ export default function WhyChooseUsSection() {
                           </div>
                           {" "}
                           <h5 className="pxl-item--title el-empty">
-                            State of the Art Equipment
+                            Experieanced Trainers
                           </h5>
                           {" "}
                           <div className="pxl-item--description el-empty">
-                            {"We are well equipped with the most up-to-date equipment & sound systems to enhance your class experience. Studios are designed for high-intensity classes."}
+                            Experienced trainers give personalized training guidance.
                           </div>
                           {" "}
                         </div>
@@ -234,11 +234,11 @@ export default function WhyChooseUsSection() {
                           </div>
                           {" "}
                           <h5 className="pxl-item--title el-empty">
-                            programs for weight loss
+                            BMI and Diet Guidance
                           </h5>
                           {" "}
                           <div className="pxl-item--description el-empty">
-                            {"We Have special & high priority program for who want to loose weight. We consult with physicians & dieticians & provide training according to Your requirement"}
+                            BMI assessment and customized diet guidance.
                           </div>
                           {" "}
                         </div>
@@ -255,11 +255,11 @@ export default function WhyChooseUsSection() {
                           </div>
                           {" "}
                           <h5 className="pxl-item--title el-empty">
-                            programs for weight loss
+                            BMI and Diet Guidance
                           </h5>
                           {" "}
                           <div className="pxl-item--description el-empty">
-                            {"We Have special & high priority program for who want to loose weight. We consult with physicians & dieticians & provide training according to Your requirement"}
+                            BMI assessment and customized diet guidance.
                           </div>
                           {" "}
                         </div>
@@ -292,11 +292,11 @@ export default function WhyChooseUsSection() {
                           </div>
                           {" "}
                           <h5 className="pxl-item--title el-empty">
-                            State of the Art Equipment
+                           Weight Management
                           </h5>
                           {" "}
                           <div className="pxl-item--description el-empty">
-                            {"We are well equipped with the most up-to-date equipment & sound systems to enhance your class experience. Studios are designed for high-intensity classes."}
+                            Support for both weight loss and weight gain goals.
                           </div>
                           {" "}
                         </div>
@@ -313,11 +313,11 @@ export default function WhyChooseUsSection() {
                           </div>
                           {" "}
                           <h5 className="pxl-item--title el-empty">
-                            State of the Art Equipment
+                           Weight Management
                           </h5>
                           {" "}
                           <div className="pxl-item--description el-empty">
-                            {"We are well equipped with the most up-to-date equipment & sound systems to enhance your class experience. Studios are designed for high-intensity classes."}
+                            Support for both weight loss and weight gain goals.
                           </div>
                           {" "}
                         </div>

@@ -57,12 +57,12 @@ export default function PricingSection() {
                           <div className="pxl-pricing pxl-pricing1  is-popular" data-wow-delay="ms">
                             {" "}
                             <span className="most-popular">
-                              MOST POPULAR
+                              VALUE FOR MONEY
                             </span>
                             {" "}
                             <h5 className="pxl-item--title el-empty">
                               <span>
-                                FREED PASS
+                              Elite
                               </span>
                             </h5>
                             {" "}
@@ -71,13 +71,13 @@ export default function PricingSection() {
                               <h2 className="pxl-item--price">
                                 {" "}
                                 <span className="pxl-item--currency">
-                                  $
+                                ₹
                                 </span>
-                                {" 20/"}
+                                {" 7,500/"}
                               </h2>
                               {" "}
                               <div className="pxl-item--time el-empty">
-                                month
+                                Year
                               </div>
                               {" "}
                             </div>
@@ -93,7 +93,7 @@ export default function PricingSection() {
                                   <path d="M19.8709 0H15.8291L8.39258 7H12.4343L19.8709 0Z" fill="#FF4D24" />
                                   {" "}
                                 </svg>
-                                {" Staffed Hours Only"}
+                                Full-year gym membership
                               </div>
                               {" "}
                               <div className="is-active">
@@ -105,7 +105,7 @@ export default function PricingSection() {
                                   <path d="M19.8709 0H15.8291L8.39258 7H12.4343L19.8709 0Z" fill="#FF4D24" />
                                   {" "}
                                 </svg>
-                                {" Fitness Floor & Cardio"}
+                                Weight training and cardio facilities
                               </div>
                               {" "}
                               <div className="is-active">
@@ -117,7 +117,7 @@ export default function PricingSection() {
                                   <path d="M19.8709 0H15.8291L8.39258 7H12.4343L19.8709 0Z" fill="#FF4D24" />
                                   {" "}
                                 </svg>
-                                {" 30-Minute Consultation"}
+                                Strength and functional training
                               </div>
                               {" "}
                               <div className="is-active">
@@ -129,7 +129,7 @@ export default function PricingSection() {
                                   <path d="M19.8709 0H15.8291L8.39258 7H12.4343L19.8709 0Z" fill="#FF4D24" />
                                   {" "}
                                 </svg>
-                                {" Club 360 Class"}
+                                BMI assessment
                               </div>
                               {" "}
                               <div className="is-active">
@@ -141,9 +141,32 @@ export default function PricingSection() {
                                   <path d="M19.8709 0H15.8291L8.39258 7H12.4343L19.8709 0Z" fill="#FF4D24" />
                                   {" "}
                                 </svg>
-                                {" 50% Off on Guest Passes"}
+                                Personalized fitness goal guidance
                               </div>
                               {" "}
+                              <div className="is-active">
+                                {" "}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="7" viewBox="0 0 20 7" fill="none">
+                                  {" "}
+                                  <path d="M12.0623 0H8.02055L0.583984 7H4.62575L12.0623 0Z" fill="#FF4D24" />
+                                  {" "}
+                                  <path d="M19.8709 0H15.8291L8.39258 7H12.4343L19.8709 0Z" fill="#FF4D24" />
+                                  {" "}
+                                </svg>
+                                Workout planning guidance
+                              </div>
+                              <div className="is-active">
+                                {" "}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="7" viewBox="0 0 20 7" fill="none">
+                                  {" "}
+                                  <path d="M12.0623 0H8.02055L0.583984 7H4.62575L12.0623 0Z" fill="#FF4D24" />
+                                  {" "}
+                                  <path d="M19.8709 0H15.8291L8.39258 7H12.4343L19.8709 0Z" fill="#FF4D24" />
+                                  {" "}
+                                </svg>
+                                Diet and nutrition guidance
+                              </div>
+                              
                             </div>
                             {" "}
                             <div className="pxl-item--button">
@@ -171,7 +194,7 @@ export default function PricingSection() {
                             {" "}
                             <h5 className="pxl-item--title el-empty">
                               <span>
-                                WEEEKLY PASS
+                              Pro
                               </span>
                             </h5>
                             {" "}
@@ -180,13 +203,13 @@ export default function PricingSection() {
                               <h2 className="pxl-item--price">
                                 {" "}
                                 <span className="pxl-item--currency">
-                                  $
+                                ₹
                                 </span>
-                                {" 35.99/"}
+                                {" 4000/"}
                               </h2>
                               {" "}
                               <div className="pxl-item--time el-empty">
-                                month
+                                6 Month
                               </div>
                               {" "}
                             </div>
@@ -292,7 +315,7 @@ export default function PricingSection() {
                             {" "}
                             <h5 className="pxl-item--title el-empty">
                               <span>
-                                MONTHLY PASS
+                              Starter
                               </span>
                             </h5>
                             {" "}
@@ -301,9 +324,9 @@ export default function PricingSection() {
                               <h2 className="pxl-item--price">
                                 {" "}
                                 <span className="pxl-item--currency">
-                                  $
+                                ₹
                                 </span>
-                                {" 45.99/"}
+                                {" 1,500/"}
                               </h2>
                               {" "}
                               <div className="pxl-item--time el-empty">

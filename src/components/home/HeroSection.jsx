@@ -93,7 +93,105 @@ export default function HeroSection() {
                       <h3 className="pxl-item--title ft-plateia wow PXLfadeInUp" data-wow-delay="600ms">
                         {" GOAL"}
                       </h3>
+                    </div>
+
+
+                    <div className="pxl-heading--inner pxl-heading--bottom">
                       
+                      <h6>Build your strength.<br/> Transform your life.</h6>
+                      <p>Your fitness journey starts at Impact Fitness. Train with expert guidance, modern equipment and a motivating environment.</p>
+                      <div id="pxl-pxl_button-stats-button-1-2168" className="pxl-button">
+                    
+                          <a href="#" className="btn pxl-icon-active btn-default  pxl-icon--right" data-wow-delay="ms">
+                            
+                            <i aria-hidden="true" className="far fa-plus" />
+                            
+                            <span className="pxl--btn-text pxl-wobble" data-animation="pxl-xspin">
+                              
+                              <span>
+                                S
+                              </span>
+                              <span>
+                                T
+                              </span>
+                              <span>
+                                A
+                              </span>
+                              <span>
+                                R
+                              </span>
+                              <span>
+                                T
+                              </span>
+                              <span>
+                                {" "}
+                              </span>
+                              <span>
+                                Y
+                              </span>
+                              <span>
+                                O
+                              </span>
+                              <span>
+                                U
+                              </span>
+                              <span>
+                                R
+                              </span>
+                              <span>
+                                {" "}
+                              </span>
+                              <span>
+                                F
+                              </span>
+                              
+                              <span>
+                                I
+                              </span>
+                              <span>
+                                T
+                              </span>
+                              <span>
+                                N
+                              </span>
+                              <span>
+                                E
+                              </span>
+                              <span>
+                                S
+                              </span>
+                              <span>
+                                S
+                              </span>
+                              <span>
+                              {" "}
+                              </span>
+                              <span>
+                                J
+                              </span>
+                              <span>
+                                O
+                              </span>
+                              <span>
+                                U
+                              </span>
+                              <span>
+                                R
+                              </span>
+                              <span>
+                                N
+                              </span>
+                              <span>
+                                E
+                              </span>
+                              <span>
+                                Y
+                              </span>
+                              
+                            </span>
+                            
+                          </a>
+                  </div>
                     </div>
                     
                   </div>

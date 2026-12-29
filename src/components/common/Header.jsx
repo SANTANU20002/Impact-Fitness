@@ -49,7 +49,7 @@ export default function Header() {
                         
                                 <li>
                           
-                                  <a className="" href="#">
+                                  <a className="" href="https://share.google/EqrKqN1MRF5QX9wF0">
                             
                                     <LocationOnOutlinedIcon/>
                             
@@ -80,11 +80,11 @@ export default function Header() {
                       
                               <div className="pxl-icon1 style-default  " data-wow-delay="ms">
                         
-                                <a href="#" className="social_media">
+                                <a href="https://www.instagram.com/impact_fitnes" className="social_media">
                                   < InstagramIcon />
                                 </a>
                         
-                                <a  href="#" className="social_media">
+                                <a  href="https://share.google/EqrKqN1MRF5QX9wF0" className="social_media">
                           
                                   <GoogleIcon />
                           

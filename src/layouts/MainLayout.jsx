@@ -222,13 +222,13 @@ export default function MainLayout({ children }) {
                                   </p>
                                 
                                   <div className="pxl-item--description el-empty">
-                                    +91 99048 24301
+                                  tikadiyakishan@gmail.com
                                   </div>
                                 
                                 </div>
                               
                                 <div className="pxl-item--link">
-                                  <a href="tel:+919904824301">
+                                  <a href="mailto:tikadiyakishan@gmail.com">
                                     <i className="flaticon-right-chevron rtl-icon" />
                                   </a>
                                 </div>
@@ -269,7 +269,7 @@ export default function MainLayout({ children }) {
                                 </div>
                               
                                 <div className="pxl-item--link">
-                                  <a href="#">
+                                  <a href="https://share.google/EYmvrKZMsVLGP0kwW">
                                     <i className="flaticon-right-chevron rtl-icon" />
                                   </a>
                                 </div>
@@ -318,12 +318,12 @@ export default function MainLayout({ children }) {
                           
                             <div className="pxl-icon1 style-default  " data-wow-delay="ms">
                             
-                              <a className="layout-repeater-item-layout-item-1" href="#">
+                              <a className="layout-repeater-item-layout-item-1" href="https://www.instagram.com/impact_fitnes">
                               
                                 < InstagramIcon />
                               
                               </a>
-                              <a className="layout-repeater-item-layout-item-1" href="#">
+                              <a className="layout-repeater-item-layout-item-1" href="https://maps.app.goo.gl/TLjMXGGxFvZ2ou6HA?g_st=ac">
                               
                                 < GoogleIcon />
                               

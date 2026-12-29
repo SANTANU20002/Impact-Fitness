@@ -2184,7 +2184,7 @@ body.rtl .e-con {
     top: -80px;
 }
 .home-page .block.block-hero-row-1 {
-    padding: 290px 0px 307px 0px;
+    padding: 250px 0px 150px 0px;
 }
 body:not(.layout-editor-active) .home-page .block.block-hero-particle-1 .pxl-particle .layout-repeater-item-hero-item-1 {
     top: 0%;
@@ -2229,7 +2229,8 @@ body:not(.layout-editor-active) .home-page .block.block-hero-particle-1 .pxl-par
     margin-top: 5px;
 }
 .home-page .block.block-hero-heading-3 .pxl-heading {
-    text-align: right;
+    display: flex;
+    justify-content: space-between;
 }
 .home-page .block.block-hero-heading-3 .pxl-heading .icon-heading {
     justify-content: right;
@@ -2241,8 +2242,20 @@ body:not(.layout-editor-active) .home-page .block.block-hero-particle-1 .pxl-par
     font-size: 96px;
     letter-spacing: 4.8px;
 }
+.home-page .block.block-hero-heading-3 .pxl-heading h6{
+    margin-top: 20px;
+}
 .home-page .block.block-hero-heading-3 .pxl-heading .pxl-heading--inner {
     margin-bottom: 0px;
+    position: relative;
+    z-index: 2;
+}
+.home-page .block.block-hero-heading-3 .pxl-heading .pxl-heading--inner:nth-child(2){
+    width: 400px;
+    text-align: right;
+}
+.home-page .block.block-hero-heading-3 .pxl-heading .pxl-heading--inner:nth-child(2) p{
+    color: #fff;
 }
 body:not(.rtl) .home-page .block.block-hero-image-1 {
     left: 0px;
@@ -2265,7 +2278,7 @@ body:not(.layout-editor-active) .home-page .block.block-hero-particle-2 .pxl-par
     right: -100px;
 }
 .home-page .block.block-feature-cards-row-1 {
-    margin-top: 20px;
+    margin-top: 0px;
     margin-bottom: 0px;
 }
 .home-page .block.block-stats-row-1 {
@@ -2865,16 +2878,23 @@ body.rtl .home-page .block.block-workouts-text-slip-2 {
 }
 @media(max-width:880px) {
     .home-page .block.block-hero-row-1 {
-        padding: 120px 0px 120px 0px;
+        padding: 60px 0px 120px 0px;
     }
     .home-page .block.block-hero-heading-1 .pxl-heading .pxl-item--title {
         font-size: 50px;
+    }
+    .home-page .block.block-hero-heading-3 .pxl-heading .pxl-heading--inner:nth-child(2){
+        width: 100%;
+        text-align: left;
     }
     .home-page .block.block-hero-heading-2 .pxl-heading .pxl-item--title {
         font-size: 100px;
     }
     .home-page .block.block-hero-heading-2 .pxl-heading .pxl-heading--inner {
         margin-bottom: 20px;
+    }
+    .home-page .block.block-hero-heading-3 .pxl-heading {
+        flex-direction: column;
     }
     .home-page .block.block-hero-heading-3 .pxl-heading .pxl-item--title {
         font-size: 50px;
@@ -3268,7 +3288,7 @@ body.rtl .home-page .block.block-workouts-text-slip-2 {
     bottom: 0px;
 }
 .layout-127 .block.block-footer-heading-1 .pxl-heading .pxl-item--title {
-    font-size: 50px;
+    font-size: 40px;
     text-transform: uppercase;
     line-height: 60px;
     letter-spacing: 3px;
@@ -3314,7 +3334,7 @@ body.rtl .layout-127 .block.block-footer-divider-2 {
     border-width: 1px;
 }
 .layout-127 .block.block-footer-column-2>.block-populated {
-    padding: 5px 64px 15px 57px;
+    padding: 5px 50px 15px 30px;
 }
 .layout-127 .block.block-footer-logo-2>.widget-content {
     margin: 0px 0px 20px 0px;
@@ -3396,7 +3416,7 @@ body.rtl .layout-127 .block.block-footer-divider-3 {
     border-width: 1px;
 }
 .layout-127 .block.block-footer-column-3>.block-populated {
-    padding: 25px 0px 0px 65px;
+    padding: 25px 0px 0px 50px;
 }
 .layout-127 .block.block-footer-heading-4>.widget-content {
     margin: 0px 0px 13px 0px;
@@ -3512,6 +3532,18 @@ body.rtl .layout-127 .block.block-footer-image-1 {
     width: auto;
     max-width: auto;
 }
+#pxl-link-pxl_link-footer-link-3-9222 {
+    height: 300px;
+    column-count: 2;
+    column-fill: auto;
+    column-gap: 25px;
+    overflow: hidden;
+}
+
+#pxl-link-pxl_link-footer-link-3-9222 li {
+    break-inside: avoid;
+    margin-bottom: 10px;
+}
 @media(max-width:1366px) {
     .layout-127 .block.block-footer-heading-1 .pxl-heading .pxl-item--title {
         font-size: 40px;
@@ -3583,27 +3615,34 @@ body.rtl .layout-127 .block.block-footer-image-1 {
     .layout-127 .block.block-footer-column-7.content-column>.layout-widget-wrap {
         justify-content: flex-start;
     }
+    #pxl-link-pxl_link-footer-link-3-9222 {
+        height: auto;
+        column-count: 1;
+        column-fill: auto;
+        column-gap: 0;
+        overflow: hidden;
+    }
 }
 @media(min-width:768px) {
     .layout-127 .block.block-footer-column-1 {
-        width: 46.559%;
+        width: 35%;
     }
     .layout-127 .block.block-footer-column-2 {
-        width: 32.33%;
+        width: 30%;
     }
     .layout-127 .block.block-footer-column-3 {
-        width: 20.752%;
+        width: 35%;
     }
 }
 @media(max-width:1366px) and (min-width:768px) {
     .layout-127 .block.block-footer-column-1 {
-        width: 40%;
-    }
-    .layout-127 .block.block-footer-column-2 {
         width: 35%;
     }
+    .layout-127 .block.block-footer-column-2 {
+        width: 30%;
+    }
     .layout-127 .block.block-footer-column-3 {
-        width: 25%;
+        width: 35%;
     }
 }
 .layout-5367 .block.block-header-column-9>.block-populated {
@@ -15929,6 +15968,7 @@ body.rtl .pxl-testimonial-carousel1 .pxl-item--image {
 .pxl-pricing1 .pxl-item--meta {
     display: flex;
     align-items: baseline
+    
 }
 .pxl-pricing1 .pxl-item--price {
     line-height: 1;
@@ -15995,7 +16035,7 @@ body.rtl .pxl-testimonial-carousel1 .pxl-item--image {
 }
 .pxl-pricing1:hover .most-popular,
 .pxl-pricing1.is-popular .most-popular {
-    top: 37px;
+    top: 50px;
     opacity: 1;
     visibility: visible;
     transform: translateY(50%)rotate(90deg)
@@ -16013,7 +16053,6 @@ body.rtl .pxl-testimonial-carousel1 .pxl-item--image {
             --link-color-hover: #FF4D24;
             --link-color-active: #FF4D24;
         }
-No Content: #
 .mptt-shortcode-wrapper .mptt-shortcode-table:first-of-type{display:table!important}.mptt-shortcode-wrapper .mptt-shortcode-table .mptt-event-container:hover{height:auto!important;min-height:100%!important}body.mprm_ie_browser .mptt-shortcode-wrapper .mptt-event-container{height:auto!important}@media (max-width:767px){.mptt-shortcode-wrapper .mptt-shortcode-table:first-of-type{display:none!important}}
         .e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
         .e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {

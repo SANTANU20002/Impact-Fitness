@@ -1,5 +1,31 @@
-
 // layout="grid" shows the same cards in a static grid; the default is the carousel.
+import BodyTransformation from "../../../public/assets/images/services/Body-Transformation-Programs.png";
+import CardioTraining from "../../../public/assets/images/services/Cardio-Training.png";
+import CrossFit from "../../../public/assets/images/services/CrossFit.png";
+import DietNutrition from "../../../public/assets/images/services/Diet-Nutrition-Guidance.png";
+import FunctionalTraining from "../../../public/assets/images/services/Functional-Training.png";
+import PersonalTraining from "../../../public/assets/images/services/Personal-Training.png";
+import StrengthTraining from "../../../public/assets/images/services/Strength-Training.png";
+import SupplementGuidance from "../../../public/assets/images/services/Supplement-Guidance.png";
+import WeightGain from "../../../public/assets/images/services/Weight-Gain.png";
+import WeightLoss from "../../../public/assets/images/services/Weight-Loss.png";
+import WeightTraining from "../../../public/assets/images/services/Weight-Training.png";
+
+// Cards are shown and numbered in this order.
+const featureCards = [
+  { title: "Weight Training", image: WeightTraining },
+  { title: "Personal Training", image: PersonalTraining },
+  { title: "Cardio Training", image: CardioTraining },
+  { title: "Strength Training", image: StrengthTraining },
+  { title: "Functional Training", image: FunctionalTraining },
+  { title: "CrossFit Programs", image: CrossFit },
+  { title: "Body Sculpting", image: BodyTransformation },
+  { title: "Weight Loss Programs", image: WeightLoss },
+  { title: "Weight Gain Programs", image: WeightGain },
+  { title: "Diet Guidance", image: DietNutrition },
+  { title: "Supplement Guidance", image: SupplementGuidance },
+];
+
 export default function FeatureCardsSection({ layout = 'carousel' }) {
   const isGrid = layout === 'grid';
 
@@ -25,203 +51,41 @@ export default function FeatureCardsSection({ layout = 'carousel' }) {
                         {" "}
                         <div className={isGrid ? "feature-cards-grid-list" : "pxl-swiper-wrapper"}>
                           {" "}
-                          <div className="pxl-swiper-slide">
-                            {" "}
-                            <div className="pxl-item--inner ">
+                          {featureCards.map(({ title, image }, index) => (
+                            <div className="pxl-swiper-slide" key={title}>
                               {" "}
-                              <div className="pxl-item--featured">
+                              <div className="pxl-item--inner ">
                                 {" "}
-                                <a href="#">
+                                <div className="pxl-item--featured">
                                   {" "}
-                                  <img loading="lazy" decoding="async" alt="service1" className="" height="340" src="/assets/images/sections/group-squat-training.webp" title="service1" width="598" />
-                                  {" "}
-                                </a>
-                              </div>
-                              {" "}
-                              <div className="pxl-item--holder">
-                                {" "}
-                                <h4 className="pxl-item--title">
-                                  {" "}
-                                  <a href="#">
-                                    group workout
+                                  <a>
+                                    {" "}
+                                    {/* image.src covers Next.js imports; Vite/CRA imports are already strings */}
+                                    <img loading="lazy" decoding="async" alt={`service${index + 1}`} className="" height="340" src={image.src ?? image} title={`service${index + 1}`} width="598" />
+                                    {" "}
                                   </a>
-                                </h4>
+                                </div>
                                 {" "}
-                                <svg className="pxl-item--svg-stroke" strokeWidth="1.2">
-                                  <text className="pxl-item-text--svg-stroke" x="50%" dominantBaseline="middle" textAnchor="middle" y="50%">
-                                    {" 01 "}
-                                  </text>
-                                </svg>
+                                <div className="pxl-item--holder">
+                                  {" "}
+                                  <h4 className="pxl-item--title">
+                                    {" "}
+                                    <a>
+                                      {title}
+                                    </a>
+                                  </h4>
+                                  {" "}
+                                  <svg className="pxl-item--svg-stroke" strokeWidth="1.2">
+                                    <text className="pxl-item-text--svg-stroke" x="50%" dominantBaseline="middle" textAnchor="middle" y="50%">
+                                      {` ${String(index + 1).padStart(2, "0")} `}
+                                    </text>
+                                  </svg>
+                                </div>
+                                {" "}
                               </div>
                               {" "}
                             </div>
-                            {" "}
-                          </div>
-                          {" "}
-                          <div className="pxl-swiper-slide">
-                            {" "}
-                            <div className="pxl-item--inner ">
-                              {" "}
-                              <div className="pxl-item--featured">
-                                {" "}
-                                <a href="#">
-                                  {" "}
-                                  <img loading="lazy" decoding="async" alt="service2" className="" height="340" src="/assets/images/sections/rowing-machine-training.webp" title="service2" width="598" />
-                                  {" "}
-                                </a>
-                              </div>
-                              {" "}
-                              <div className="pxl-item--holder">
-                                {" "}
-                                <h4 className="pxl-item--title">
-                                  {" "}
-                                  <a href="#">
-                                    Personal Training
-                                  </a>
-                                </h4>
-                                {" "}
-                                <svg className="pxl-item--svg-stroke" strokeWidth="1.2">
-                                  <text className="pxl-item-text--svg-stroke" x="50%" dominantBaseline="middle" textAnchor="middle" y="50%">
-                                    {" 02 "}
-                                  </text>
-                                </svg>
-                              </div>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                          <div className="pxl-swiper-slide">
-                            {" "}
-                            <div className="pxl-item--inner ">
-                              {" "}
-                              <div className="pxl-item--featured">
-                                {" "}
-                                <a href="#">
-                                  {" "}
-                                  <img loading="lazy" decoding="async" alt="service3" className="" height="340" src="/assets/images/sections/overhead-barbell-press.webp" title="service3" width="598" />
-                                  {" "}
-                                </a>
-                              </div>
-                              {" "}
-                              <div className="pxl-item--holder">
-                                {" "}
-                                <h4 className="pxl-item--title">
-                                  {" "}
-                                  <a href="#">
-                                    Muscle Building
-                                  </a>
-                                </h4>
-                                {" "}
-                                <svg className="pxl-item--svg-stroke" strokeWidth="1.2">
-                                  <text className="pxl-item-text--svg-stroke" x="50%" dominantBaseline="middle" textAnchor="middle" y="50%">
-                                    {" 03 "}
-                                  </text>
-                                </svg>
-                              </div>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                          <div className="pxl-swiper-slide">
-                            {" "}
-                            <div className="pxl-item--inner ">
-                              {" "}
-                              <div className="pxl-item--featured">
-                                {" "}
-                                <a href="#">
-                                  {" "}
-                                  <img loading="lazy" decoding="async" alt="service4" className="" height="340" src="/assets/images/sections/ab-crunch-workout.webp" title="service4" width="598" />
-                                  {" "}
-                                </a>
-                              </div>
-                              {" "}
-                              <div className="pxl-item--holder">
-                                {" "}
-                                <h4 className="pxl-item--title">
-                                  {" "}
-                                  <a href="#">
-                                    DIGITAL COACHING
-                                  </a>
-                                </h4>
-                                {" "}
-                                <svg className="pxl-item--svg-stroke" strokeWidth="1.2">
-                                  <text className="pxl-item-text--svg-stroke" x="50%" dominantBaseline="middle" textAnchor="middle" y="50%">
-                                    {" 04 "}
-                                  </text>
-                                </svg>
-                              </div>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                          <div className="pxl-swiper-slide">
-                            {" "}
-                            <div className="pxl-item--inner ">
-                              {" "}
-                              <div className="pxl-item--featured">
-                                {" "}
-                                <a href="#">
-                                  {" "}
-                                  <img loading="lazy" decoding="async" alt="service5" className="" height="340" src="/assets/images/sections/spotted-bench-press.webp" title="service5" width="598" />
-                                  {" "}
-                                </a>
-                              </div>
-                              {" "}
-                              <div className="pxl-item--holder">
-                                {" "}
-                                <h4 className="pxl-item--title">
-                                  {" "}
-                                  <a href="#">
-                                    {"PERSONAL TRAINING"}
-                                  </a>
-                                </h4>
-                                {" "}
-                                <svg className="pxl-item--svg-stroke" strokeWidth="1.2">
-                                  <text className="pxl-item-text--svg-stroke" x="50%" dominantBaseline="middle" textAnchor="middle" y="50%">
-                                    {" 05 "}
-                                  </text>
-                                </svg>
-                              </div>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                          <div className="pxl-swiper-slide">
-                            {" "}
-                            <div className="pxl-item--inner ">
-                              {" "}
-                              <div className="pxl-item--featured">
-                                {" "}
-                                <a href="#">
-                                  {" "}
-                                  <img loading="lazy" decoding="async" alt="service6" className="" height="340" src="/assets/images/sections/woman-lunge-exercise.webp" title="service6" width="598" />
-                                  {" "}
-                                </a>
-                              </div>
-                              {" "}
-                              <div className="pxl-item--holder">
-                                {" "}
-                                <h4 className="pxl-item--title">
-                                  {" "}
-                                  <a href="#">
-                                    {"WEIGHLOSS PROGRAM"}
-                                  </a>
-                                </h4>
-                                {" "}
-                                <svg className="pxl-item--svg-stroke" strokeWidth="1.2">
-                                  <text className="pxl-item-text--svg-stroke" x="50%" dominantBaseline="middle" textAnchor="middle" y="50%">
-                                    {" 06 "}
-                                  </text>
-                                </svg>
-                              </div>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
+                          ))}
                           {" "}
                         </div>
                         {" "}

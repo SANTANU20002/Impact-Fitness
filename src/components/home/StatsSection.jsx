@@ -163,19 +163,15 @@ export default function StatsSection() {
                         </div>
                         {" "}
                         <div className="pxl--item-title">
-                          FITNESS Trainee
+                        Training Services
                         </div>
                         {" "}
                       </div>
                       {" "}
                       <div className="pxl--counter-number">
                         {" "}
-                        <h1 className="pxl--counter-value effect-default" data-duration="2000" data-startnumber="1" data-endnumber="251" data-to-value="251" data-delimiter="">
+                        <h1 className="pxl--counter-value effect-default" data-duration="2000" data-startnumber="1" data-endnumber="11" data-to-value="11" data-delimiter="">
                           1
-                        </h1>
-                        {" "}
-                        <h1 className="pxl--counter-prefix">
-                          K
                         </h1>
                         {" "}
                         <span className="pxl--counter-suffix">
@@ -218,12 +214,8 @@ export default function StatsSection() {
                       {" "}
                       <div className="pxl--counter-number">
                         {" "}
-                        <h1 className="pxl--counter-value effect-default" data-duration="2000" data-startnumber="1" data-endnumber="251" data-to-value="251" data-delimiter="">
+                        <h1 className="pxl--counter-value effect-default" data-duration="2000" data-startnumber="1" data-endnumber="50" data-to-value="50" data-delimiter="">
                           1
-                        </h1>
-                        {" "}
-                        <h1 className="pxl--counter-prefix">
-                          K
                         </h1>
                         {" "}
                         <span className="pxl--counter-suffix">
@@ -259,20 +251,20 @@ export default function StatsSection() {
                         </div>
                         {" "}
                         <div className="pxl--item-title">
-                          FITNESS Trainee
+                          Trainer Expereance
                         </div>
                         {" "}
                       </div>
                       {" "}
                       <div className="pxl--counter-number">
                         {" "}
-                        <h1 className="pxl--counter-value effect-default" data-duration="2000" data-startnumber="1" data-endnumber="251" data-to-value="251" data-delimiter="">
+                        <h1 className="pxl--counter-value effect-default" data-duration="2000" data-startnumber="1" data-endnumber="10" data-to-value="10" data-delimiter="">
                           1
                         </h1>
                         {" "}
-                        <h1 className="pxl--counter-prefix">
-                          K
-                        </h1>
+                        <h6 className="pxl--counter-prefix">
+                          Year
+                        </h6>
                         {" "}
                         <span className="pxl--counter-suffix">
                           +

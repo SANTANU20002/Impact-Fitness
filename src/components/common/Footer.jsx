@@ -54,7 +54,7 @@ export default function Footer() {
                                   <div id="pxl_heading-footer-heading-1-1583" className="pxl-item--subtitle stroke-animate px-sub-title-stroke  default " data-wow-delay="ms" data-target="#pxl_heading-footer-heading-1-1583">
                                     {" "}
                                     <svg className="pxl-item--svg-stroke" strokeWidth="1.2" stroke="var(--primary-color)">
-                                      <text className="pxl-item-text--svg-stroke" x="50%" dominantBaseline="middle" textAnchor="middle" y="50%">
+                                      <text className="pxl-item-text--svg-stroke" x="50%" dominantBaseline="middle" textAnchor="middle" y="50%" style={{fontSize: "30px"}}>
                                         {" CORE STRENGTH "}
                                       </text>
                                     </svg>
@@ -301,7 +301,7 @@ export default function Footer() {
                                   <a className="" href="#">
                                     {" "}
                                     <span>
-                                      PERSONAL TRAINING
+                                    Weight Training
                                     </span>
                                     {" "}
                                   </a>
@@ -312,7 +312,7 @@ export default function Footer() {
                                   <a className="" href="#">
                                     {" "}
                                     <span>
-                                      GROUP WORKOUT
+                                    Personal Training
                                     </span>
                                     {" "}
                                   </a>
@@ -323,7 +323,7 @@ export default function Footer() {
                                   <a className="" href="#">
                                     {" "}
                                     <span>
-                                      MUSCLE BUILDING
+                                    Cardio Training
                                     </span>
                                     {" "}
                                   </a>
@@ -334,7 +334,7 @@ export default function Footer() {
                                   <a className="" href="#">
                                     {" "}
                                     <span>
-                                      VIRTUAL GYM TRAINING
+                                    Strength Training
                                     </span>
                                     {" "}
                                   </a>
@@ -345,7 +345,7 @@ export default function Footer() {
                                   <a className="" href="#">
                                     {" "}
                                     <span>
-                                      WEIGHTLOSS TRAINING
+                                    Functional Training
                                     </span>
                                     {" "}
                                   </a>
@@ -356,12 +356,68 @@ export default function Footer() {
                                   <a className="" href="#">
                                     {" "}
                                     <span>
-                                      BODY STRETCHING
+                                    CrossFit Programs
                                     </span>
                                     {" "}
                                   </a>
                                 </li>
                                 {" "}
+                                <li>
+                                  {" "}
+                                  <a className="" href="#">
+                                    {" "}
+                                    <span>
+                                    Body Sculpting
+                                    </span>
+                                    {" "}
+                                  </a>
+                                </li>
+                                {" "}
+                                <li>
+                                  {" "}
+                                  <a className="" href="#">
+                                    {" "}
+                                    <span>
+                                    Weight Loss Programs
+                                    </span>
+                                    {" "}
+                                  </a>
+                                </li>
+                                {" "}
+                                <li>
+                                  {" "}
+                                  <a className="" href="#">
+                                    {" "}
+                                    <span>
+                                    Weight Gain
+                                    </span>
+                                    {" "}
+                                  </a>
+                                </li>
+                                {" "}
+                                <li>
+                                  {" "}
+                                  <a className="" href="#">
+                                    {" "}
+                                    <span>
+                                    Diet & Nutrition Guidance
+                                    </span>
+                                    {" "}
+                                  </a>
+                                </li>
+                                {" "}
+                                <li>
+                                  {" "}
+                                  <a className="" href="#">
+                                    {" "}
+                                    <span>
+                                    Supplement Guidance
+                                    </span>
+                                    {" "}
+                                  </a>
+                                </li>
+                                {" "}
+                                
                               </ul>
                               {" "}
                             </div>
@@ -458,8 +514,8 @@ export default function Footer() {
                                 <div className="pxl-item--inner " data-wow-delay="ms">
                                   {" "}
                                   <p>
-                                    {"© 2026 "}
-                                    <a href="#" rel="noopener" target="_blank">
+                                    {"© 2027 "}
+                                    <a href="/" rel="noopener" target="_blank">
                                       Impact Fitness
                                     </a>
                                     <strong>
@@ -491,13 +547,13 @@ export default function Footer() {
                               <div className="pxl-icon1 style-round-box  style-2" data-wow-delay="ms">
                                 
                                 {" "}
-                                <a className="layout-repeater-item-footer-item-2" href="#">
+                                <a className="layout-repeater-item-footer-item-2" href="https://www.google.com/search?sca_esv=c94f0ac440078868&rlz=1C5GCEM_enIN1180IN1181&sxsrf=AKL5yDiYVAWfUKqGu7B49cJxZrbUIg9zgg:1798563033860&kgmid=/g/11jsr8zr37&q=IMPACT+FITNESS&shem=dlvs1,epsd1,esd2e,ltae,rimspwouoe,sdpie&shndl=30&source=sh/x/loc/uni/m1/1&kgs=cfe40ba8df8b029b&utm_source=dlvs1,epsd1,esd2e,ltae,rimspwouoe,sdpie,sh/x/loc/uni/m1/1">
                                   {" "}
                                   <i aria-hidden="true" className="fab fa-google-plus-g" />
                                   {" "}
                                 </a>
                                 {" "}
-                                <a className="layout-repeater-item-footer-item-3" href="#">
+                                <a className="layout-repeater-item-footer-item-3" href="https://www.instagram.com/impact_fitnes">
                                   {" "}
                                   <i aria-hidden="true" className="fab fa-instagram" />
                                   {" "}
@@ -528,18 +584,7 @@ export default function Footer() {
                                   <a className="" href="#">
                                     {" "}
                                     <span>
-                                      Privacy Policy
-                                    </span>
-                                    {" "}
-                                  </a>
-                                </li>
-                                {" "}
-                                <li>
-                                  {" "}
-                                  <a className="" href="#">
-                                    {" "}
-                                    <span>
-                                      {"Terms & Condition"}
+                                    Rules & Regulations
                                     </span>
                                     {" "}
                                   </a>
