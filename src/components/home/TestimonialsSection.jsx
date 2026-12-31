@@ -210,7 +210,18 @@ export default function TestimonialsSection() {
                   </div>
                   
                 </div> */}
-        <iframe src="https://widgets.sociablekit.com/google-reviews/iframe/25737822" frameborder="0" width="100%" height="430px" style={{overflowY: "hidden"}}></iframe>
+        <iframe
+  src="https://widgets.sociablekit.com/google-reviews/iframe/25737822"
+  title="Impact Fitness Google Reviews"
+  frameBorder="0"
+  width="100%"
+  height="430"
+  loading="lazy"
+  style={{
+    overflowY: "hidden",
+    border: "none",
+  }}
+></iframe>
                 
               </div>
               

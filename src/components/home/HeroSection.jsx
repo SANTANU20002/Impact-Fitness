@@ -102,7 +102,7 @@ export default function HeroSection() {
                       <p>Your fitness journey starts at Impact Fitness. Train with expert guidance, modern equipment and a motivating environment.</p>
                       <div id="pxl-pxl_button-stats-button-1-2168" className="pxl-button">
                     
-                          <a href="#" className="btn pxl-icon-active btn-default  pxl-icon--right" data-wow-delay="ms">
+                          <a href="/contact" className="btn pxl-icon-active btn-default  pxl-icon--right" data-wow-delay="ms">
                             
                             <i aria-hidden="true" className="far fa-plus" />
                             

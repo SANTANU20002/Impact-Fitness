@@ -1,15 +1,15 @@
 // layout="grid" shows the same cards in a static grid; the default is the carousel.
-import BodyTransformation from "../../../public/assets/images/services/Body-Transformation-Programs.png";
-import CardioTraining from "../../../public/assets/images/services/Cardio-Training.png";
-import CrossFit from "../../../public/assets/images/services/CrossFit.png";
-import DietNutrition from "../../../public/assets/images/services/Diet-Nutrition-Guidance.png";
-import FunctionalTraining from "../../../public/assets/images/services/Functional-Training.png";
-import PersonalTraining from "../../../public/assets/images/services/Personal-Training.png";
-import StrengthTraining from "../../../public/assets/images/services/Strength-Training.png";
-import SupplementGuidance from "../../../public/assets/images/services/Supplement-Guidance.png";
-import WeightGain from "../../../public/assets/images/services/Weight-Gain.png";
-import WeightLoss from "../../../public/assets/images/services/Weight-Loss.png";
-import WeightTraining from "../../../public/assets/images/services/Weight-Training.png";
+import BodyTransformation from "/assets/images/services/Body-Transformation-Programs.png";
+import CardioTraining from "/assets/images/services/Cardio-Training.png";
+import CrossFit from "/assets/images/services/CrossFit.png";
+import DietNutrition from "/assets/images/services/Diet-Nutrition-Guidance.png";
+import FunctionalTraining from "/assets/images/services/Functional-Training.png";
+import PersonalTraining from "/assets/images/services/Personal-Training.png";
+import StrengthTraining from "/assets/images/services/Strength-Training.png";
+import SupplementGuidance from "/assets/images/services/Supplement-Guidance.png";
+import WeightGain from "/assets/images/services/Weight-Gain.png";
+import WeightLoss from "/assets/images/services/Weight-Loss.png";
+import WeightTraining from "/assets/images/services/Weight-Training.png";
 
 // Cards are shown and numbered in this order.
 const featureCards = [

@@ -171,7 +171,7 @@ export default function PricingSection() {
                             {" "}
                             <div className="pxl-item--button">
                               {" "}
-                              <a className="btn btn-default pxl-wobble" data-animation="pxl-xspin" href="#">
+                              <a className="btn btn-default pxl-wobble" data-animation="pxl-xspin" href="/contact">
                                 {" "}
                                 <span>
                                   GET MEMBERSHIP
@@ -292,7 +292,7 @@ export default function PricingSection() {
                             {" "}
                             <div className="pxl-item--button">
                               {" "}
-                              <a className="btn btn-default pxl-wobble" data-animation="pxl-xspin" href="#">
+                              <a className="btn btn-default pxl-wobble" data-animation="pxl-xspin" href="/contact">
                                 {" "}
                                 <span>
                                   GET MEMBERSHIP
@@ -425,7 +425,7 @@ export default function PricingSection() {
                             {" "}
                             <div className="pxl-item--button">
                               {" "}
-                              <a className="btn btn-default pxl-wobble" data-animation="pxl-xspin" href="#">
+                              <a className="btn btn-default pxl-wobble" data-animation="pxl-xspin" href="/contact">
                                 {" "}
                                 <span>
                                   GET MEMBERSHIP

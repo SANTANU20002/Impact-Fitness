@@ -147,7 +147,7 @@ h1.page-banner-title { font-size: 60px; }
 .shop-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
 .shop-card { text-align: center; }
 .shop-photo { position: relative; margin-bottom: 20px; background: #161616; }
-.shop-page .shop-photo img { width: 100%; aspect-ratio: 1; object-fit: contain; }
+.shop-page .shop-photo img { width: 100%; height: 220px; aspect-ratio: 1; object-fit: cover; }
 .shop-badge { position: absolute; top: 15px; left: 15px; z-index: 1; padding: 0 14px; background: #ff4d24; color: #fff; }
 .shop-actions { position: absolute; right: 12px; top: 12px; display: grid; gap: 8px; opacity: 0; transition: opacity .3s; }
 .shop-card:hover .shop-actions, .shop-card:focus-within .shop-actions { opacity: 1; }
@@ -155,6 +155,8 @@ h1.page-banner-title { font-size: 60px; }
 .shop-page .shop-actions button { width: 40px; height: 40px; padding: 0; border: 0; border-radius: 0; background: #fff; color: #110e10; cursor: pointer; }
 .shop-page .shop-actions button:hover { background: #ff4d24; color: #fff; }
 .shop-page .shop-card h2 { font-size: 16px; }
+.shop-page .shop-card  { display: flex; justify-content: space-between; flex-direction: column; }
+
 .shop-page .shop-rating { margin: 0; color: #ff4d24; }
 .shop-page .shop-price { color: #fff; font-weight: 600; margin: 0 0 12px; }
 .shop-price del { opacity: .5; margin-right: 8px; }
@@ -239,6 +241,7 @@ h1.page-banner-title { font-size: 60px; }
   }
   
   @media (max-width: 575px) {
+    .shop-page .shop-photo img{height: auto;}
     .page_cta_section {
       padding: 40px 15px;
     }
@@ -16299,3 +16302,263 @@ body.rtl .pxl-testimonial-carousel1 .pxl-item--image {
 @media (max-width: 1200px) { .feature-cards-grid-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 575px) { .feature-cards-grid-list { grid-template-columns: minmax(0, 1fr); } }
 .tutorial_link{display: none !important;}
+
+
+.rules-page {
+    background: #110e10;
+    overflow: hidden;
+  }
+  
+  .rules-page * {
+    box-sizing: border-box;
+  }
+  
+  .rules-section {
+    padding: 100px 15px;
+  }
+  
+  .rules-container {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  
+  /* Main heading */
+  
+  .rules-heading {
+    max-width: 750px;
+    margin: 0 auto 65px;
+    text-align: center;
+  }
+  
+  .rules-subtitle {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: #ff4d24;
+    font: 700 13px/1.5 Montserrat, sans-serif;
+    letter-spacing: 3px;
+  }
+  
+  .rules-heading h2 {
+    margin: 0 0 20px;
+    color: #fff;
+    text-transform: uppercase;
+  }
+  
+  .rules-heading h2 span {
+    color: #ff4d24;
+  }
+  
+  .rules-heading > p {
+    margin: 0;
+    color: #aaa;
+    font: 400 14px/1.9 Montserrat, sans-serif;
+  }
+  
+  /* Rules section */
+  
+  .rules-content {
+    margin-bottom: 55px;
+  }
+  
+  .rules-language-heading {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 25px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #363636;
+  }
+  
+  .rules-language-heading > span {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background: #ff4d24;
+    color: #fff;
+    font: 700 14px Montserrat, sans-serif;
+  }
+  
+  .rules-language-heading h3 {
+    margin: 0;
+    color: #fff;
+    font: 700 23px/1.4 Montserrat, sans-serif;
+  }
+  
+  /* Individual rules */
+  
+  .rules-list {
+    display: grid;
+    gap: 12px;
+  }
+  
+  .rules-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 24px 28px;
+    background: #161616;
+    border-left: 3px solid transparent;
+    transition: border-color .3s, background .3s;
+  }
+  
+  .rules-item:hover {
+    border-left-color: #ff4d24;
+    background: #1c1c1c;
+  }
+  
+  .rules-number {
+    flex-shrink: 0;
+    color: #ff4d24;
+    font: 700 22px/1.5 Montserrat, sans-serif;
+  }
+  
+  .rules-item p {
+    margin: 0;
+    color: #ddd;
+    font: 500 14px/1.9 Montserrat, sans-serif;
+  }
+  
+  /* Gujarati section */
+  
+  .rules-gujarati .rules-item p {
+    font-family: 'Noto Sans Gujarati', 'Nirmala UI', sans-serif;
+    font-size: 17px;
+    line-height: 2;
+  }
+  
+  /* Agreement section */
+  
+  .rules-agreement {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 35px;
+    background: #1b1718;
+    border: 1px solid #363636;
+    border-left: 4px solid #ff4d24;
+  }
+  
+  .rules-agreement-number {
+    flex-shrink: 0;
+    color: #ff4d24;
+    font: 700 48px/1 Montserrat, sans-serif;
+  }
+  
+  .rules-agreement h3 {
+    margin: 0 0 10px;
+    color: #fff;
+    font: 700 20px/1.4 Montserrat, sans-serif;
+  }
+  
+  .rules-agreement p {
+    margin: 0;
+    color: #aaa;
+    font: 400 13px/1.9 Montserrat, sans-serif;
+  }
+  
+  /* Tablet */
+  
+  @media (max-width: 991px) {
+    .rules-section {
+      padding: 75px 20px;
+    }
+  
+    .rules-heading h2 {
+      font-size: 32px;
+    }
+  
+    .rules-item {
+      padding: 22px;
+    }
+  }
+  
+  /* Mobile */
+  
+  @media (max-width: 575px) {
+    .rules-section {
+      padding: 60px 15px;
+    }
+  
+    .rules-heading {
+      margin-bottom: 45px;
+    }
+  
+    .rules-heading h2 {
+      font-size: 25px;
+    }
+  
+    .rules-heading > p {
+      font-size: 13px;
+    }
+  
+    .rules-content {
+      margin-bottom: 40px;
+    }
+  
+    .rules-language-heading {
+      gap: 12px;
+    }
+  
+    .rules-language-heading > span {
+      width: 40px;
+      height: 40px;
+    }
+  
+    .rules-language-heading h3 {
+      font-size: 18px;
+    }
+  
+    .rules-item {
+      gap: 14px;
+      padding: 18px 15px;
+    }
+  
+    .rules-number {
+      font-size: 18px;
+    }
+  
+    .rules-item p {
+      font-size: 12px;
+      line-height: 1.9;
+    }
+  
+    .rules-gujarati .rules-item p {
+      font-size: 15px;
+    }
+  
+    .rules-agreement {
+      align-items: flex-start;
+      gap: 15px;
+      padding: 22px 17px;
+    }
+  
+    .rules-agreement-number {
+      font-size: 35px;
+    }
+  
+    .rules-agreement h3 {
+      font-size: 17px;
+    }
+  
+    .rules-agreement p {
+      font-size: 12px;
+    }
+  }
+  @media (max-width: 1199px) {
+
+    .pxl-header-menu.is-open {
+      visibility: visible !important;
+      opacity: 1 !important;
+      transform: translateX(0) !important;
+      pointer-events: auto !important;
+    }
+  
+    .pxl-header-menu-backdrop.is-open {
+      visibility: visible !important;
+      opacity: 1 !important;
+      pointer-events: auto !important;
+    }
+  
+  }

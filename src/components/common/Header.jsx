@@ -1,9 +1,23 @@
+import { useEffect } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 const logo = '/assets/images/logo/impact-fitness-logo.webp';
 import PhoneOutlinedIcon from '@mui/icons-material/PhoneOutlined';
 import LocationOnOutlinedIcon from '@mui/icons-material/LocationOnOutlined';
 import GoogleIcon from '@mui/icons-material/Google';
 import InstagramIcon from '@mui/icons-material/Instagram';
 export default function Header() {
+  const { key } = useLocation();
+
+  // Close the mobile menu after every navigation
+  useEffect(() => {
+    document
+      .querySelectorAll('.pxl-header-menu, .pxl-nav-mobile-button, .pxl-header-menu-backdrop')
+      .forEach((el) => el.classList.remove('active'));
+
+    document.body.classList.remove('body-overflow');
+    document.body.style.overflow = '';
+  }, [key]);
+
   return (
     <>
       <header id="pxl-header-elementor" className="is-sticky">
@@ -118,12 +132,9 @@ export default function Header() {
                             <div className="widget-content">
                       
                               <div className="pxl-logo " data-wow-delay="ms">
-                        
-                                <a href="/">
-                          
-                                  <img alt="" className="attachment-full" height="63" src={logo} width="271" />
-                          
-                                </a>
+                                <Link to="/">
+                                  <img alt="logo" className="attachment-full" height="63" src={logo} width="271" />
+                                </Link>
                               </div>
                       
                             </div>
@@ -149,41 +160,29 @@ export default function Header() {
                                   <ul id="menu-menu-one-page" className="pxl-menu-primary clearfix">
                             
                                     <li id="menu-item-6618" className="menu-item menu-item-type-custom menu-item-object-custom pxl-megamenu menu-item-6618">
-                                      <a href="/">
-                                        Home
-                                      </a>
+                                      <Link to="/">Home</Link>
                               
                                       
                                     </li>
                             
                                     <li id="menu-item-6619" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-6619">
-                                      <a href="/about">
-                                        About
-                                      </a>
+                                    <Link to="/about">About</Link>
                                     </li>
                             
                                     <li id="menu-item-6620" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-6620">
-                                      <a href="/services">
-                                        Services
-                                      </a>
+                                    <Link to="/services">Services</Link>
                                     </li>
                             
                                     <li id="menu-item-6622" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-6622">
-                                      <a href="/membership">
-                                      Membership
-                                      </a>
+                                    <Link to="/membership">Membership</Link>
                                     </li>
                             
                                     <li id="menu-item-6621" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-6621">
-                                      <a href="/shop">
-                                      Supplements
-                                      </a>
+                                    <Link to="/supliments">Supplements</Link>
                                     </li>
                             
                                     <li id="menu-item-6623" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-6623">
-                                      <a href="/contact">
-                                      contact 
-                                      </a>
+                                    <Link to="/contact">Contact</Link>
                                     </li>
                             
                                   </ul>
@@ -210,7 +209,7 @@ export default function Header() {
                       
                               <div id="pxl-pxl_button-header-button-1-4802" className="pxl-button">
                         
-                                <a href="#" className="btn pxl-icon-active btn-primary  pxl-icon--left" data-wow-delay="ms">
+                                <a href="tel:+919904824301" className="btn pxl-icon-active btn-primary  pxl-icon--left" data-wow-delay="ms">
                           
                                   <span className="pxl--btn-text pxl-wobble" data-animation="pxl-xspin">
                             
@@ -328,12 +327,10 @@ export default function Header() {
                             <div className="widget-content">
                       
                               <div className="pxl-logo " data-wow-delay="ms">
-                        
-                                <a href="/">
-                          
-                                  <img alt="" className="attachment-full" height="63" src={logo} width="271" />
-                          
-                                </a>
+
+                                <Link to="/">
+                                <img alt="" className="attachment-full" height="63" src={logo} width="271" />
+                                </Link>
                               </div>
                       
                             </div>
@@ -359,40 +356,28 @@ export default function Header() {
                                   <ul id="menu-menu-one-page-1" className="pxl-menu-primary clearfix">
                             
                                     <li className="menu-item menu-item-type-custom menu-item-object-custom pxl-megamenu menu-item-6618">
-                                      <a href="/">
-                                        Home
-                                      </a>
+                                    <Link to="/">Home</Link>
                               
                                     </li>
                             
                                     <li className="menu-item menu-item-type-custom menu-item-object-custom menu-item-6619">
-                                      <a href="/about">
-                                        About
-                                      </a>
+                                    <Link to="/about">About</Link>
                                     </li>
                             
                                     <li className="menu-item menu-item-type-custom menu-item-object-custom menu-item-6620">
-                                      <a href="/services">
-                                        Services
-                                      </a>
+                                    <Link to="/services">Services</Link>
                                     </li>
                             
                                     <li className="menu-item menu-item-type-custom menu-item-object-custom menu-item-6622">
-                                      <a href="/membership">
-                                      Membership
-                                      </a>
+                                    <Link to="/membership">Membership</Link>
                                     </li>
                             
                                     <li className="menu-item menu-item-type-custom menu-item-object-custom menu-item-6621">
-                                      <a href="/shop">
-                                      Supplements
-                                      </a>
+                                    <Link to="/supliments">Supplements</Link>
                                     </li>
                             
                                     <li className="menu-item menu-item-type-custom menu-item-object-custom menu-item-6623">
-                                      <a href="/contact">
-                                      contact 
-                                      </a>
+                                    <Link to="/contact">Contact</Link>
                                     </li>
                             
                                   </ul>
@@ -523,10 +508,10 @@ export default function Header() {
               <div className="row">
         
                 <div className="pxl-header-branding">
-          
-                  <a href="/" title="Impact" rel="home">
-                    <img src={logo} alt="Impact" />
-                  </a>
+        
+                  <Link to="/" title="Impact" rel="home">
+                    <img src={logo} alt="Impact Fitness" />
+                  </Link>
                 </div>
         
                 <div className="pxl-header-menu">
@@ -537,9 +522,9 @@ export default function Header() {
             
                     <div className="pxl-logo-mobile pxl-hide-xl">
               
-                      <a href="/" title="Impact" rel="home">
-                        <img src={logo} alt="Impact" />
-                      </a>
+                    <Link to="/" title="Impact" rel="home">
+                    <img src={logo} alt="Impact Fitness" />
+                  </Link>
                     </div>
             
                     <div className="pxl-header-mobile-search pxl-hide-xl">
@@ -560,64 +545,53 @@ export default function Header() {
                       <ul id="menu-menu-main" className="pxl-menu-primary clearfix">
                 
                         <li id="menu-item-45" className="menu-item menu-item-type-custom menu-item-object-custom pxl-megamenu menu-item-45">
-                          <a href="/">
-                            <span>
-                              Home
-                            </span>
-                          </a>
-                  
+                          <Link to="/"><span>Home</span> </Link>
                           
                   
                         </li>
                 
                         <li id="menu-item-53" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-53">
-                          <a href="/about">
-                            <span>
+                          <Link to="/about"><span>
                               About
-                            </span>
-                          </a>
+                            </span></Link>
                   
                   
                         </li>
                 
                         <li id="menu-item-54" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-54">
-                          <a href="/services">
-                            <span>
+                         
+                          <Link to="/services"><span>
                             Services
-                            </span>
-                          </a>
+                            </span></Link>
                 
                   
                         </li>
                 
                         <li id="menu-item-55" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-55">
-                          <a href="/membership">
-                            <span>
+                         
+                          <Link to="/membership"><span>
                             Membership
-                            </span>
-                          </a>
+                            </span></Link>
                   
                           
                   
                         </li>
                 
                         <li id="menu-item-57" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-57">
-                          <a href="/shop">
-                            <span>
+                          
+                          <Link to="/supliments"><span>
                             Supplements
-                            </span>
-                          </a>
+                            </span></Link>
                   
                           
                   
                         </li>
                 
                         <li id="menu-item-945" className="menu-item menu-item-type-custom menu-item-object-custom menu-item-945">
-                          <a href="/contact">
-                            <span>
+                    
+                          <Link to="/contact"><span>
                             Contact
-                            </span>
-                          </a>
+                            </span></Link>
                   
                         </li>
                 

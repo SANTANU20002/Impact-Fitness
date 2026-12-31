@@ -68,62 +68,47 @@ export default function StatsSection() {
                   {" "}
                   <div id="pxl-pxl_button-stats-button-1-2168" className="pxl-button">
                     {" "}
-                    <a href="#" className="btn pxl-icon-active btn-default  pxl-icon--right" data-wow-delay="ms">
+                    <a href="/about" className="btn pxl-icon-active btn-default  pxl-icon--right" data-wow-delay="ms">
                       {" "}
                       <i aria-hidden="true" className="far fa-plus" />
                       {" "}
                       <span className="pxl--btn-text pxl-wobble" data-animation="pxl-xspin">
                         {" "}
                         <span>
-                          G
-                        </span>
-                        <span>
                           E
                         </span>
                         <span>
-                          T
+                          X
                         </span>
                         <span>
-                          {" "}
+                          P
                         </span>
                         <span>
-                          S
-                        </span>
-                        <span>
-                          T
-                        </span>
-                        <span>
-                          A
-                        </span>
-                        <span>
-                          R
-                        </span>
-                        <span>
-                          T
-                        </span>
-                        <span>
-                          E
-                        </span>
-                        <span>
-                          D
-                        </span>
-                        <span>
-                          {" "}
-                        </span>
-                        <span>
-                          T
+                          L
                         </span>
                         <span>
                           O
                         </span>
                         <span>
-                          D
+                          R
                         </span>
                         <span>
-                          A
+                          E
                         </span>
                         <span>
-                          Y
+                          {" "}
+                        </span>
+                        <span>
+                          M
+                        </span>
+                        <span>
+                          O
+                        </span>
+                        <span>
+                          R
+                        </span>
+                        <span>
+                          E
                         </span>
                         {" "}
                       </span>

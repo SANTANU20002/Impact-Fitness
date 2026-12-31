@@ -1,5 +1,6 @@
 const details = [
   ['Phone no', 'Call Us Anytime', '+91 99048 24301', 'tel:+919904824301'],
+  ['E-mail', 'Email Us', 'impact@gmail.com', 'mailto:impact@gmail.com'],
   ['ADDRESS', 'VISIT OUR GYM', 'Jyoti Tower, Near Haria School, Ranjit Nagar, Jamnagar, Gujarat 361006'],
 ];
 
